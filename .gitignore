@@ -31,3 +31,8 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Local environment files (keep only the empty template)
+.env
+.env.*
+!.env.example
